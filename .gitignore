@@ -1,0 +1,14 @@
+# 编译产物
+*.exe
+*.obj
+*.o
+*.out
+*.bin
+
+# 编辑器 / IDE 配置
+.vs/
+.vscode/
+*.layout
+
+# Dev-C++ 生成的可执行文件
+BackTrack/BackTrack

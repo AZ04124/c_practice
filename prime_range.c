@@ -1,0 +1,34 @@
+#include <stdio.h>
+int main()
+{
+
+    int m, n;
+    int i;
+    int cnt = 0;
+    int sum = 0;
+    printf("请输入m和n，此程序可以计算出m和n之间的素数个数及其中所有素数的和\n");
+    scanf("%d %d", &m, &n);
+
+    for (i = m; i <= n; i++)
+    {
+        int isPrime = 1;
+        int k;
+        for (k = 2; k < i - 1; k++)
+        {
+            if (i % k == 0)
+            {
+                isPrime = 0;
+                break;
+            }
+        }
+
+        if (isPrime)
+        {
+            cnt++;
+            sum += i;
+        }
+    }
+    printf("%d和%d之间素数的个数为%d,这些素数的和为%d", m, n, cnt, sum);
+
+    return 0;
+}
